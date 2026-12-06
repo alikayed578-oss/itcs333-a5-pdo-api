@@ -175,4 +175,4 @@ try {
     send_json(['error' => 'method not allowed'], 405);
 } catch (PDOException $e) {
     send_json(['error' => 'server error'], 500);
-}
+};
